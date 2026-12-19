@@ -15,7 +15,7 @@ Once implemented, the HTML is the single authoritative copy of visible content. 
 
 - Heading: **Joseph Kelly**
 - Line 1: "Computer Science at Northeastern"
-- Line 2: "Technical Operations & Automation Co-op at SLATE"
+- Line 2: "Planning to pursue my master’s through PlusOne"
 - No bio paragraph (removed at Joseph's request, 2026-10-14).
 
 ## 2. Professional links (directly under the introduction)
@@ -40,7 +40,7 @@ Order: MailCart, NU Insights, Auto Lead.
 - Contributions:
   - Built asynchronous per-recipient sending with spreadsheet-driven personalization, conditional content, attachments, and live progress, with cancellation and retry handling.
   - Integrated the Gmail and Microsoft Graph APIs, Clerk authentication, and Stripe subscriptions with team-seat billing.
-  - Kept UI previews and sent messages consistent with shared cross-language personalization tests, part of a 495-test suite.
+  - Wrote 685 automated tests, including 20 shared cases that check whether JavaScript previews match emails rendered in Python.
 - Technologies: React, FastAPI, PostgreSQL, Stripe, Clerk, OpenAI API
 - Screenshot: composer with live preview from the public home page, example contact data (`assets/images/mailcart-composer.webp`)
 
@@ -75,12 +75,16 @@ Added at Joseph's request on 2026-10-14. Facts come from the public repository R
 ## 4. Background (compact)
 
 **Education**
-Northeastern University, Khoury College of Computer Science — B.S. in Computer Science, Systems Concentration, Minor in Mathematics. Expected May 2028.
+- B.S. in Computer Science · Expected May 2028
+  Northeastern University, Khoury College of Computer Science. Systems concentration and a minor in mathematics.
+- M.S. in Computer Science · Planned for May 2029
+  Northeastern University, PlusOne Program
+
 GPA is not shown on the page; the resume carries it.
 
 **Experience**
-- SLATE — Technical Operations & Automation Co-op · Jul 2026 – present
-  "Building Python QA and document-analysis tools for healthcare claims and plan contracts."
+- SLATE — Technical Operations & Automation Co-op · Jul 2026 – Dec 2026
+  "Built a Python service that checked healthcare claims against source files from 23 administrators across 59 report layouts. Developed tools to flag financial risks in health plans and stop-loss contracts."
 - Alactive, London — Mobile Frontend Engineer · Nov 2024 – Dec 2024
   "Shipped SwiftUI features for an early-stage iOS app."
 
