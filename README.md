@@ -16,7 +16,7 @@ This is a development preview, not production hosting. There is no build step an
 
 - `public/index.html`: page content (the authoritative copy of visible text)
 - `public/styles.css`: styles and design tokens
-- `public/assets/`: fonts, screenshots, favicon
+- `public/assets/`: fonts, travel photos, screenshots, favicon
 - `docs/`: content brief (`content.md`), decisions, QA report (`qa.md`), deployment handoff
 - `resume/resume-portfolio.tex`: résumé source, kept outside the web root
 
@@ -31,6 +31,8 @@ The résumé PDF and personal email are not published. Keep the résumé source 
 | `assets/fonts/fraunces-latin-opsz.woff2` | Fontsource `@fontsource-variable/fraunces` 5.3.0 (latin, wght + opsz); retained but no longer loaded | SIL OFL 1.1, `Fraunces-OFL.txt` |
 | `assets/fonts/sora-latin-wght.woff2` | Fontsource `@fontsource-variable/sora` 5.3.0 (latin, wght), headings/name/role | SIL OFL 1.1, `Sora-OFL.txt` |
 | `assets/fonts/public-sans-latin-wght.woff2` | Fontsource `@fontsource-variable/public-sans` 5.3.0 (latin, wght) | SIL OFL 1.1, `PublicSans-OFL.txt` |
+| `assets/images/joseph-kelly.webp`, `assets/images/joseph-kelly-large.webp` | Hero portrait at 1800×1200 and 3200×2133, with metadata removed | Provided by Joseph |
+| `assets/images/rocky-coast.webp` | Contact section landscape at 2400×1600, with metadata removed | Provided by Joseph |
 | `assets/images/mailcart-composer.webp` | Composer preview on the public usemailcart.com home page; example contact data only | Joseph's product |
 | `assets/images/nu-insights-plan.webp` | Course Builder on nuinsights.josephkelly.dev with an example plan (Computer Science, BACS, 2026–2027 catalog, Systems concentration, "Fill without AI") | Joseph's product |
 | `assets/images/auto-lead-demo.webp` | `docs/assets/demo.png` in github.com/joseph-kelly1/auto-lead (synthetic demo, fictional parcels) | Joseph's project |

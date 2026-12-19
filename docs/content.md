@@ -14,8 +14,8 @@ Once implemented, the HTML is the single authoritative copy of visible content. 
 ## 1. Introduction
 
 - Heading: **Joseph Kelly**
-- Line 1: "Computer Science at Northeastern"
-- Line 2: "Planning to pursue my master’s through PlusOne"
+- Role: "Computer Science at Northeastern"
+- Portrait of Joseph in front of misty hills.
 - No bio paragraph (removed at Joseph's request, 2026-10-14).
 
 ## 2. Professional links (directly under the introduction)
@@ -92,8 +92,9 @@ Leadership and coursework are omitted; the resume carries them.
 
 ## 5. Footer / contact
 
-- Line: "Get in touch: kelly.jos@northeastern.edu or josephkelly1107@gmail.com" (personal email added at Joseph's request, 2026-10-14)
-- Repeat links: Email, GitHub, LinkedIn, Resume
+- Place the contact details over the black rocks in Joseph's coastal photograph.
+- Line: "Get in touch: kelly.jos@northeastern.edu"
+- Repeat links: Email, GitHub, LinkedIn
 - No phone number anywhere.
 
 ## Wireframes
