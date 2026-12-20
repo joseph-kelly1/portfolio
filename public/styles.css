@@ -139,8 +139,14 @@ nav a {
   min-height: 44px;
 }
 
-/* Intro */
+/* Keep the intro and navigation near the edges of the photo on wide screens. */
+.site-header, .intro {
+  --max: clamp(74rem, 84vw, 100rem);
+}
+
+/* Stop enlarging the portrait once the hero reaches its height limit. */
 .intro {
+  --portrait-max: 120rem;
   position: relative;
   isolation: isolate;
   display: grid;
@@ -170,16 +176,24 @@ nav a {
 
 .portrait {
   z-index: -1;
+  max-width: var(--portrait-max);
+  margin-inline: auto;
   overflow: hidden;
   background: var(--surface);
 }
 
 .portrait img {
   width: 108%;
+  max-width: var(--portrait-max);
   height: 100%;
   object-fit: cover;
   object-position: 50% 34%;
   display: block;
+}
+
+@media (width > 120rem) {
+  .portrait { border-radius: var(--radius-frame); }
+  main > .intro, .intro + #projects { border-top-color: transparent; }
 }
 
 .intro .links a { background-color: rgb(247 241 232 / .65); }
